@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark background matching theme_color -->
+  <rect width="512" height="512" fill="#09090b"/>
+
+  <!-- Chat bubble icon -->
+  <g fill="#ffffff">
+    <!-- Main bubble -->
+    <path d="M128 144c-35.3 0-64 28.7-64 64v128c0 35.3 28.7 64 64 64h32v48c0 6.1 3.4 11.6 8.8 14.3 5.4 2.7 11.9 2.1 16.8-1.5l67.6-50.7H384c35.3 0 64-28.7 64-64V208c0-35.3-28.7-64-64-64H128z"/>
+
+    <!-- AI sparkle accent -->
+    <circle cx="384" cy="128" r="32" fill="#818cf8"/>
+    <path d="M384 88l6 18h18l-15 11 6 18-15-11-15 11 6-18-15-11h18z" fill="#ffffff"/>
+  </g>
+
+  <!-- Text: AC (AiChatney) -->
+  <text x="256" y="280" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#09090b" text-anchor="middle" dominant-baseline="middle">AC</text>
+</svg>
